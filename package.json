@@ -34,8 +34,8 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.5.6",
-		"@commitlint/cli": "^21.2.1",
-		"@commitlint/config-angular": "^21.2.0",
+		"@commitlint/cli": "^21.3.0",
+		"@commitlint/config-angular": "^21.3.0",
 		"@swc/cli": "^0.8.1",
 		"@swc/core": "^1.15.46",
 		"@swc/helpers": "^0.5.23",
